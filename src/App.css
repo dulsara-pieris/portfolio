@@ -9,6 +9,10 @@
     font-family: 'princessSofia';
     src: url('assets/fonts/princess-sofia/PrincessSofia-Regular.ttf');
 }
+@font-face {
+    font-family: 'sahir yesta';
+    src: url('./assets/fonts/sahir-yesta/Sahir\ Yesta.ttf');
+}
 body {
     background-color: var(--background);
 }
