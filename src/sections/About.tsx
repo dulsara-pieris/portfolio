@@ -1,0 +1,36 @@
+import '../styles/About.css'
+import BounceCards from  '../components/BounceCards'
+
+const images = [
+  'https://images.unsplash.com/photo-1724152312974-d4d48b8b36fd?w=480&h=480&fit=crop',
+  'https://images.unsplash.com/photo-1762846818262-33c197852fa8?w=480&h=480&fit=crop',
+  'https://images.unsplash.com/photo-1721407964262-f9864b562453?w=480&h=480&fit=crop',
+  'https://images.unsplash.com/photo-1776394254711-4a0d7345269a?w=480&h=480&fit=crop',
+  'https://images.unsplash.com/photo-1763440519433-5467759054fc?w=480&h=480&fit=crop'
+];
+
+
+export default function About() {
+    return (
+        <BounceCards
+        className='images-about'
+        images={images}
+        containerWidth={500}
+        containerHeight={320}
+        cardSize={165}
+        spread={121}
+        rotation={17}
+        arc={0}
+        pushDistance={45}
+        hoverScale={1.09}
+        bounciness={0.2}
+        animationDelay={0}
+        animationStagger={0.21}
+        borderWidth={2}
+        borderColor="#ffffff"
+        radius={25}
+        shadow
+        enableHover
+        />
+    )
+}
