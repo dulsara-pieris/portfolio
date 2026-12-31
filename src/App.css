@@ -9,12 +9,16 @@ html,body {
     background-color: var(--background) !important;
 }
 @font-face {
-    font-family: 'princessSofia';
-    src: url('assets/fonts/princess-sofia/PrincessSofia-Regular.ttf');
-}
-@font-face {
     font-family: 'sahir yesta';
     src: url('./assets/fonts/sahir-yesta/Sahir\ Yesta.ttf');
+}
+@font-face {
+    font-family: 'butterfly';
+    src: url('assets/fonts/butterfly-kids/ButterflyKids-Regular.ttf');
+}
+@font-face {
+    font-family: 'shadows';
+    src: url('assets/fonts/shadows-into-light-two/ShadowsIntoLightTwo-Regular.ttf');
 }
 html,body {
     background-color: var(--background);
@@ -22,3 +26,4 @@ html,body {
 h1 {
     font-family: 'sahir yesta';
 }
+p {font-family: 'shadows', 'Courier New', Courier, monospace;}
