@@ -1,6 +1,8 @@
 import '../styles/About.css'
 import BounceCards from  '../components/BounceCards'
 
+import GithubContribution from '../components/GithubContribution';
+
 const images = [
   'https://images.unsplash.com/photo-1724152312974-d4d48b8b36fd?w=480&h=480&fit=crop',
   'https://images.unsplash.com/photo-1762846818262-33c197852fa8?w=480&h=480&fit=crop',
@@ -34,6 +36,7 @@ export default function About() {
             shadow
             enableHover
             />
+            <GithubContribution />
         </div>
     )
 }
