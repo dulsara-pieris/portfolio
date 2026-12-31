@@ -8,8 +8,6 @@
     margin-inline: auto;
 }
 .contributions {
-    margin-left: auto;
-    margin-right: auto;
     width: 12px;
     height: 12px;
     background-color: var(--accent);

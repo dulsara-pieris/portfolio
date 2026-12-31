@@ -16,6 +16,24 @@ export default function About() {
     return (
         <div className="page about">
             <h1>About me</h1>
+            <div className="skills">
+                <i className="devicon-javascript-plain colored" />
+                <i className="devicon-html5-plain-wordmark colored" />
+                <i className="devicon-css3-plain-wordmark colored" />
+                <i className="devicon-nodejs-plain-wordmark colored" />
+                <i className="devicon-git-plain-wordmark colored"></i>
+                <i className="devicon-linux-plain"></i>
+                <i className="devicon-github-original" />
+                <i className="devicon-godot-plain-wordmark"></i>
+                <i className="devicon-docker-plain colored" />
+                <i className="devicon-archlinux-plain colored" />
+                <i className="devicon-vite-original colored" />
+                <i className="devicon-vscode-plain colored" />
+                <i className="devicon-typescript-plain"></i>
+            </div>
+
+
+
             <BounceCards
             className='images-about'
             images={images}
