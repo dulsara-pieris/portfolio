@@ -2,14 +2,10 @@ import '../styles/About.css'
 import BounceCards from  '../components/BounceCards'
 
 import GithubContribution from '../components/GithubContribution';
-
-const images = [
-  'https://images.unsplash.com/photo-1724152312974-d4d48b8b36fd?w=480&h=480&fit=crop',
-  'https://images.unsplash.com/photo-1762846818262-33c197852fa8?w=480&h=480&fit=crop',
-  'https://images.unsplash.com/photo-1721407964262-f9864b562453?w=480&h=480&fit=crop',
-  'https://images.unsplash.com/photo-1776394254711-4a0d7345269a?w=480&h=480&fit=crop',
-  'https://images.unsplash.com/photo-1763440519433-5467759054fc?w=480&h=480&fit=crop'
-];
+import image1 from '../assets/images/nexus-25.jpg'
+import image2 from '../assets/images/LGDC.jpg'
+import image3 from '../assets/images/battle.jpg'
+import image4 from '../assets/images/sync-25.jpg'
 
 
 export default function About() {
@@ -29,7 +25,7 @@ export default function About() {
                 <i className="devicon-linux-plain"></i>
                 <i className="devicon-github-original" />
                 <i className="devicon-godot-plain-wordmark"></i>
-                <i className="devicon-docker-plain colored" />
+                {/* <i className="devicon-docker-plain colored" /> */}
                 <i className="devicon-archlinux-plain colored" />
                 <i className="devicon-vite-original colored" />
                 <i className="devicon-vscode-plain colored" />
@@ -40,11 +36,11 @@ export default function About() {
 
             <BounceCards
             className='images-about'
-            images={images}
-            containerWidth={500}
+            images={[image1, image2, image3, image4]}
+            containerWidth={600}
             containerHeight={320}
             cardSize={165}
-            spread={121}
+            spread={141}
             rotation={17}
             arc={0}
             pushDistance={45}
@@ -52,8 +48,8 @@ export default function About() {
             bounciness={0.2}
             animationDelay={0}
             animationStagger={0.21}
-            borderWidth={2}
-            borderColor="#ffffff"
+            borderWidth={1}
+            borderColor="#1E1E2E"
             radius={25}
             shadow
             enableHover
