@@ -1,0 +1,1 @@
+{"root":["./vite.config.ts","./src/App.tsx","./src/main.tsx","./src/components/BounceCards.tsx","./src/components/GithubContribution.tsx","./src/pages/home.tsx","./src/sections/About.tsx","./src/sections/Hero.tsx"],"errors":true,"version":"6.0.3"}
