@@ -11,6 +11,11 @@ function GithubContribution() {
     const [contributions, setContributions] =
         useState<ContributionDay[]>([]);
 
+    const totalContributions = contributions.reduce(
+        (total, day) => total + day.count,
+        0
+    );
+
     useEffect(() => {
         fetch('https://github-contributions-api.jogruber.de/v4/dulsara-pieris?y=last')
             .then(response => response.json())
@@ -19,8 +24,9 @@ function GithubContribution() {
             })
     }, [])
     return (
-        <section>
+        <section className='gh'>
             <h2>Github Activity</h2>
+            <p>{`Total Contributions: ${totalContributions}`}</p>
             <div className="contribution-graph">
                 {contributions.map(day => (
                     <div key=

@@ -23,3 +23,14 @@
 .level-2 { background: #952f6c; }
 .level-3 { background: #bc187d; }
 .level-4 { background: #ff007b; }
+
+.gh h2 {
+    font-family: 'shadows' ,'Courier New', Courier, monospace;
+}
+.gh p {
+    text-align: start;
+    margin-bottom: 10px;
+    margin-left: 10vw;
+    color: var(--accent);
+    text-shadow: 1px 0 2px #000;
+}
