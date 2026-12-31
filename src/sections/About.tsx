@@ -12,25 +12,28 @@ const images = [
 
 export default function About() {
     return (
-        <BounceCards
-        className='images-about'
-        images={images}
-        containerWidth={500}
-        containerHeight={320}
-        cardSize={165}
-        spread={121}
-        rotation={17}
-        arc={0}
-        pushDistance={45}
-        hoverScale={1.09}
-        bounciness={0.2}
-        animationDelay={0}
-        animationStagger={0.21}
-        borderWidth={2}
-        borderColor="#ffffff"
-        radius={25}
-        shadow
-        enableHover
-        />
+        <div className="page about">
+            <h1>About me</h1>
+            <BounceCards
+            className='images-about'
+            images={images}
+            containerWidth={500}
+            containerHeight={320}
+            cardSize={165}
+            spread={121}
+            rotation={17}
+            arc={0}
+            pushDistance={45}
+            hoverScale={1.09}
+            bounciness={0.2}
+            animationDelay={0}
+            animationStagger={0.21}
+            borderWidth={2}
+            borderColor="#ffffff"
+            radius={25}
+            shadow
+            enableHover
+            />
+        </div>
     )
 }

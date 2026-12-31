@@ -1,9 +1,12 @@
 :root {
-    --background: #191919;
+    --background: #1E1E2E;
     --accent: #F04B9B;
 }
 * {
     color: #fff;
+}
+html,body {
+    background-color: var(--background) !important;
 }
 @font-face {
     font-family: 'princessSofia';
