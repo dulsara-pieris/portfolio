@@ -25,7 +25,8 @@
 .level-4 { background: #ff007b; }
 
 .gh h2 {
-    font-family: 'shadows' ,'Courier New', Courier, monospace;
+    font-family: 'sahir yesta', 'shadows' ,'Courier New', Courier, monospace;
+    font-size: 5vh
 }
 .gh p {
     text-align: start;
@@ -33,4 +34,6 @@
     margin-left: 10vw;
     color: var(--accent);
     text-shadow: 1px 0 2px #000;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 900
 }

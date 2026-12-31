@@ -25,7 +25,7 @@ function GithubContribution() {
     }, [])
     return (
         <section className='gh'>
-            <h2>Github Activity</h2>
+            <h2>github Activity</h2>
             <p>{`Total Contributions: ${totalContributions}`}</p>
             <div className="contribution-graph">
                 {contributions.map(day => (

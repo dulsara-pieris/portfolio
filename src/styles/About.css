@@ -1,7 +1,6 @@
-.images-about {
-    position: relative;
-    left: 50vw;
-    transform: translateX(-50%);
+.image-con-about {
+    display: flex;
+    justify-content: center;
 }
 .about {
     position: relative;

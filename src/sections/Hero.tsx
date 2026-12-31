@@ -10,23 +10,6 @@ import nexus25 from "../assets/images/nexus-25.jpg";
 import sync25 from "../assets/images/sync-25.jpg"
 
 export default function Hero() {
-    // const heroRef = useRef<HTMLDivElement>(null);
-
-    // useLayoutEffect(() => {
-    //     const ctx = gsap.context(() => {
-    //         gsap.from(".hero img", {
-    //             opacity: 0,
-    //             scale: 0.7,
-    //             y: 80,
-    //             rotation: 15,
-    //             duration: 1,
-    //             stagger: 0.2,
-    //             ease: "back.out(1.7)",
-    //         });
-    //     }, heroRef);
-
-    //     return () => ctx.revert();
-    // }, []);
     return (
         <div className="hero">
             <h1>hey, i am dulsara _</h1>
