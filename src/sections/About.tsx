@@ -15,7 +15,11 @@ const images = [
 export default function About() {
     return (
         <div className="page about">
-            <h1>About me</h1>
+            <h1>A little about me</h1>
+            <div className="about-text">
+                <p>I'm 15 and I have started coding at age of 11. I am specalised in <span>Web dev</span> </p>
+                <p>Beyond Web dev, I do Game dev, Robotics also I am curious about computer networks and DevOps</p>
+            </div>
             <div className="skills">
                 <i className="devicon-javascript-plain colored" />
                 <i className="devicon-html5-plain-wordmark colored" />

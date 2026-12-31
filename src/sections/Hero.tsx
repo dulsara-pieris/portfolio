@@ -30,7 +30,11 @@ export default function Hero() {
     return (
         <div className="hero">
             <h1>hey, i am dulsara _</h1>
-            <p>Self taught student developer</p>
+            <p>
+                Self taught student developer
+                <br /><br />
+                from Kandy, Sri Lanka
+            </p>
 
             <img src={battle} alt="Battle" className='one' />
             <img src={nexus25} alt="Battle" className='two'/>
