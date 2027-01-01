@@ -5,7 +5,13 @@
     grid-auto-columns: 12px;
     gap: 5px;
     width: max-content;
-    margin-inline: auto;
+    margin: 10px;
+}
+.graph-container {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 10px;
 }
 .contributions {
     width: 12px;
@@ -18,15 +24,25 @@
     transform: scale(1.5);
     transition: all 0.1s ease;
 }
-.level-0 { background: #302838; }
-.level-1 { background: #7b3d6a; }
-.level-2 { background: #952f6c; }
-.level-3 { background: #bc187d; }
-.level-4 { background: #ff007b; }
+.level-0 {
+    background: #302838;
+}
+.level-1 {
+    background: #7b3d6a;
+}
+.level-2 {
+    background: #952f6c;
+}
+.level-3 {
+    background: #bc187d;
+}
+.level-4 {
+    background: #ff007b;
+}
 
 .gh h2 {
-    font-family: 'sahir yesta', 'shadows' ,'Courier New', Courier, monospace;
-    font-size: 5vh
+    font-family: 'sahir yesta', 'shadows', 'Courier New', Courier, monospace;
+    font-size: clamp(24px, 5vw, 48px);
 }
 .gh p {
     text-align: start;
@@ -35,5 +51,5 @@
     color: var(--accent);
     text-shadow: 1px 0 2px #000;
     font-family: 'Courier New', Courier, monospace;
-    font-weight: 900
+    font-weight: 900;
 }

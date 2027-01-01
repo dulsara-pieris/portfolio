@@ -1,12 +1,16 @@
 :root {
-    --background: #1E1E2E;
-    --accent: #F04B9B;
+    --background: #1e1e2e;
+    --accent: #f04b9b;
 }
 * {
     color: #fff;
 }
-html,body {
+html,
+body {
     background-color: var(--background) !important;
+}
+body {
+    overflow-x: hidden;
 }
 @font-face {
     font-family: 'sahir yesta';
@@ -20,10 +24,13 @@ html,body {
     font-family: 'shadows';
     src: url('assets/fonts/shadows-into-light-two/ShadowsIntoLightTwo-Regular.ttf');
 }
-html,body {
+html,
+body {
     background-color: var(--background);
 }
 h1 {
     font-family: 'sahir yesta';
 }
-p {font-family: 'shadows', 'Courier New', Courier, monospace;}
+p {
+    font-family: 'shadows', 'Courier New', Courier, monospace;
+}

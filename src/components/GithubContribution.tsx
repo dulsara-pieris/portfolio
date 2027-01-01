@@ -27,14 +27,16 @@ function GithubContribution() {
         <section className='gh'>
             <h2>github Activity</h2>
             <p>{`Total Contributions: ${totalContributions}`}</p>
-            <div className="contribution-graph">
-                {contributions.map(day => (
-                    <div key=
-                    {day.date}
-                    className={`contributions level-${day.level}`}
-                    title={`${day.count} contributions on ${day.date}`}
-                    ></div>
-                ))}
+            <div className="graph-container">
+                <div className="contribution-graph">
+                    {contributions.map(day => (
+                        <div key=
+                        {day.date}
+                        className={`contributions level-${day.level}`}
+                        title={`${day.count} contributions on ${day.date}`}
+                        ></div>
+                    ))}
+                </div>
             </div>
         </section>
     )

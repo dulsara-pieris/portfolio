@@ -6,7 +6,7 @@ import image1 from '../assets/images/nexus-25.jpg'
 import image2 from '../assets/images/LGDC.jpg'
 import image3 from '../assets/images/battle.jpg'
 import image4 from '../assets/images/sync-25.jpg'
-import image5 from '../assets/images/scouts.jpeg'
+import image5 from '../assets/images/scouts.jpg'
 
 export default function About() {
     return (
