@@ -4,16 +4,15 @@
     transform: translateY(-50%);
     font-family: 'sahir yesta', 'butterfly', 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-weight: 900;
-    font-size: 8vw;
+    font-size: clamp(30px, 5.5rem, 200px);
     text-shadow: 2px 0 3px var(--accent);
     color: #ddc1ce;
 }
-
 .hero p {
     position: relative;
     top: 45vh;
     transform: translateY(-50%);
-    font-size: 3.3vw;
+    font-size: clamp(25px,2.4vw, 40px);
     font-style: italic;
     font-family: 'butterfly', 'Times New Roman', Times, serif;
 }

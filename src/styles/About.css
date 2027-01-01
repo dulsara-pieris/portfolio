@@ -17,12 +17,12 @@
     flex-direction: column;
     gap: 16px;
     text-align: start;
-    margin-left: 15vw;
-    margin-right: 0;
+    margin-left: 10%;
+    margin-right: 10%;
     margin-bottom: 7vh;
 }
 .about-text p {
-    font-size: 23px;
+    font-size: 1.3rem;
     line-height: 1.5;
     color: #aaa;
 }
@@ -38,8 +38,8 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
     gap: 20px;
-    margin-left: 15vw;
-    margin-right: 15vw;
+    margin-left: 10%;
+    margin-right: 10%;
 }
 .skills {
     display: flex;
