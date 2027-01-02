@@ -4,7 +4,7 @@
 }
 .about {
     position: relative;
-    top: 50vh;
+    top: 10vh;
 }
 .about h1 {
     text-shadow: 2px 0 3px var(--accent);
@@ -35,6 +35,8 @@
 }
 
 .skills {
+    position: relative;
+    top: 10vh;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
     gap: 20px;

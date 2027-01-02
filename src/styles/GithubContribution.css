@@ -21,8 +21,9 @@
     -webkit-overflow-scrolling: touch;
 }
 .gh {
-    width: 100%;
-    max-width: 100%;
+    position: relative;
+    top: 15vh;
+    width: 90%;
     min-width: 0;
     box-sizing: border-box;
     margin-top: 5vh;
@@ -31,6 +32,8 @@
     background-color: #171725;
     border-radius: 15px;
     border: 1px solid var(--accent);
+    max-width: 1000px;
+    margin-inline: auto;
 }
 .contributions {
     width: 12px;
@@ -61,6 +64,8 @@
 .gh h2 {
     font-family: 'sahir yesta', 'shadows', 'Courier New', Courier, monospace;
     font-size: clamp(24px, 5vw, 48px);
+    margin: 1vw;
+    margin-bottom: 2vw;
 }
 .gh p {
     text-align: start;

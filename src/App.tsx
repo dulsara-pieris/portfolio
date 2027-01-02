@@ -4,6 +4,7 @@ import { useState } from 'react'
 import './App.css'
 import Home from "./pages/home";
 import Projects from "./pages/Projects"
+import About from "./pages/About"
 
 function App() {
     return (
@@ -12,6 +13,7 @@ function App() {
                 <Routes>
                     <Route path="/" element={<Home />} />
                     <Route path="/projects" element={<Projects />} />
+                    <Route path="/About" element={<About />}/>
                 </Routes>
             </main>
         </>
