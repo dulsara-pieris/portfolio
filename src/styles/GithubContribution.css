@@ -34,6 +34,8 @@
     border: 1px solid var(--accent);
     max-width: 1000px;
     margin-inline: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #ff69b4 #171725 !important;
 }
 .contributions {
     width: 12px;
@@ -75,4 +77,13 @@
     text-shadow: 1px 0 2px #000;
     font-family: 'Courier New', Courier, monospace;
     font-weight: 900;
+}
+.gh::-webkit-scrollbar {width: 8px;}
+.gh::-webkit-scrollbar-track {
+    background-color: #171725;
+    border-radius: 15px;
+}
+.gh::-webkit-scrollbar-thumb {
+    background-color: #ff69b4;
+    border-radius: 15px;
 }

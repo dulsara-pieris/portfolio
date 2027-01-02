@@ -37,3 +37,15 @@ p {
 footer {
     min-height: 100vh;
 }
+
+/* SCROLL BAR */
+::-webkit-scrollbar {width: 8px;}
+::-webkit-scrollbar-track{background-color: var(--background);}
+::-webkit-scrollbar {
+    background-color: var(--background);
+    border-radius: 15px;
+}
+* {
+    scrollbar-width: thin;
+    scrollbar-color: #ff69b4 var(--background);
+}
