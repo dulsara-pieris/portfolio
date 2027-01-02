@@ -34,3 +34,6 @@ h1 {
 p {
     font-family: 'shadows', 'Courier New', Courier, monospace;
 }
+footer {
+    min-height: 100vh;
+}

@@ -8,6 +8,7 @@ export default function Home(): React.JSX.Element {
     <div>
       <Hero />
       <About />
+      <footer />
     </div>
   );
 }

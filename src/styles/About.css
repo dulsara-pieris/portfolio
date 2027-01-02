@@ -4,7 +4,7 @@
 }
 .about {
     position: relative;
-    top: 40vh;
+    top: 50vh;
 }
 .about h1 {
     text-shadow: 2px 0 3px var(--accent);
